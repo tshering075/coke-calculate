@@ -446,6 +446,7 @@ function CokeCalculator({ distributorName, distributorCode, schemes = [], onPlac
                 <TextField
                   key={item.name}
                   label={item.name}
+                  helperText={`₹${item.rate.toLocaleString("en-IN")} / case`}
                   type="number"
                   InputLabelProps={{ shrink: true }}
                   inputProps={{ min: 0, style: { ...getInputStyle(item).input } }}
@@ -555,6 +556,7 @@ function CokeCalculator({ distributorName, distributorCode, schemes = [], onPlac
                     <TextField
                       key={can}
                       label={`${can} Cases`}
+                      helperText={`₹${canRate.toLocaleString("en-IN")} / case`}
                       type="number"
                       InputLabelProps={{ shrink: true }}
                       inputProps={{ min: 0, style: { ...getInputStyle({ name: "CAN 300ml" }).input } }}
@@ -601,6 +603,7 @@ function CokeCalculator({ distributorName, distributorCode, schemes = [], onPlac
                 <TextField
                   key={item.name}
                   label={item.name}
+                  helperText={`₹${item.rate.toLocaleString("en-IN")} / case`}
                   type="number"
                   InputLabelProps={{ shrink: true }}
                   inputProps={{ min: 0, style: { ...getInputStyle(item).input } }}
